@@ -142,6 +142,6 @@ resource "aws_security_group" "demo-vpc-sg" {
       key_name      = "new" 
       count         = 3
       tags = {
-        Name = "newec2"
+        Name = "newec2instance"
       }
     }
